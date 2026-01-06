@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浪愛延續 - 流浪貓生活與物資捐贈</title>
+    <style>
+        /* 全域樣式：設定暖木質感色調 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "PingFang TC", "Microsoft JhengHei", sans-serif;
+            background: linear-gradient(rgba(245, 235, 224, 0.9), rgba(245, 235, 224, 0.9)), 
+                        url('https://images.unsplash.com/photo-1516062423079-7ca13cdc7f5a?auto=format&fit=crop&q=80&w=2000'); /* 模擬木質背景紋理 */
+            background-size: cover;
+            background-attachment: fixed;
+            color: #5d4037; /* 深木頭色文字 */
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            color: #d81b60; /* 淺粉調主色 */
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #8d6e63;
+            font-size: 1.1rem;
+        }
+
+        /* 核心功能區：卡片容器 */
+        .gallery-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* 透明卡片樣式 (Glassmorphism) */
+        .card {
+            background: rgba(255, 255, 255, 0.3); /* 半透明白色 */
+            backdrop-filter: blur(10px); /* 磨砂玻璃效果 */
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 182, 193, 0.4); /* 淺粉色邊框 */
+            border-radius: 20px;
+            width: 300px;
+            padding: 15px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 240, 245, 0.5); /* 滑過時變粉一點 */
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 15px;
+            object-fit: cover;
+            height: 200px;
+        }
+
+        .card-content {
+            padding: 15px 10px;
+            text-align: center;
+        }
+
+        .card-content h3 {
+            margin: 10px 0;
+            color: #ad1457;
+        }
+
+        /* 捐贈按鈕：淺粉色系 */
+        .btn-donate {
+            display: inline-block;
+            background-color: #fce4ec; /* 極淺粉 */
+            color: #d81b60;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px solid #f8bbd0;
+            transition: all 0.3s;
+        }
+
+        .btn-donate:hover {
+            background-color: #d81b60;
+            color: white;
+        }
+
+        /* 響應式調整 */
+        @media (max-width: 768px) {
+            .gallery-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🐈 浪愛角落</h1>
+        <p>追蹤流浪貓日常，用一份飼料溫暖牠的冬天。</p>
+    </header>
+
+    <main class="gallery-container">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&q=80&w=500" alt="流浪貓攝影 1">
+            <div class="card-content">
+                <h3>巷口的小花</h3>
+                <p>今天在公園長椅下睡得很香，需要補充幼貓飼料。</p>
+                <a href="#" class="btn-donate">捐贈物質</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&q=80&w=500" alt="流浪貓攝影 2">
+            <div class="card-content">
+                <h3>虎斑阿強</h3>
+                <p>社區守護者，近期天氣轉涼，募集貓窩與乾糧。</p>
+                <a href="#" class="btn-donate">捐贈物質</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&q=80&w=500" alt="流浪貓攝影 3">
+            <div class="card-content">
+                <h3>白白與灰灰</h3>
+                <p>兩兄弟形影不離，愛心捐贈讓牠們不再挨餓。</p>
+                <a href="#" class="btn-donate">捐贈物質</a>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
